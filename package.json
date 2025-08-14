@@ -1,0 +1,31 @@
+{
+  "name": "gbxparse",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc -p tsconfig.bot.json",
+    "start": "node dist/discord-bot.js",
+    "dev": "tsc -p tsconfig.bot.json && node dist/discord-bot.js",
+  "bot": "npx ts-node --project tsconfig.bot.json discord-bot.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "discord.js": "^14.21.0",
+    "dotenv": "^17.2.1",
+    "gbx": "^1.0.0-rc12",
+    "lzo-ts": "^0.2.3",
+    "sharp": "^0.34.3",
+    "tslib": "^2.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "@types/sharp": "^0.31.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
